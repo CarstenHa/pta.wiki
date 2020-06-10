@@ -1,1 +1,1 @@
-Welcome to the pta wiki!
+Das pta-Wiki auf [deutsch](01einleitung.md).
