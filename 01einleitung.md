@@ -17,7 +17,7 @@ Dieses Skript lädt die Openstreetmap-Daten mittels API herunter und bereitet di
 start.sh führt später auch die Skripte stopareaanalysis2html.sh und pt_analysis2html.sh aus.  
 Um den kompletten Erstellungsprozess in Gang zu setzten, reicht es, start.sh ausführen und bei der anschließenden Abfrage *a* eingeben.
 
-[weiterlesen](https://github.com/carstenha/pta/wiki/blob/master/start.sh.md)
+[weiterlesen](https://github.com/CarstenHa/pta/wiki/start.sh.md)
 
 **stopareaanalysis2html.sh**
 
