@@ -33,6 +33,8 @@ Dieses Skript kann auch nur für sich ausgeführt werden. Einfach nur den Skript
 
 Es müssen allerdings alle relevanten OSM-Daten im Ordner *osmdata* vorhanden sein.
 
+[weiterlesen](stopareaanalysis2html.sh)
+
 **pt_analysis2html.sh**
 
 Mit Hilfe dieses Skriptes werden die Routen mit den Tags
@@ -51,3 +53,6 @@ Wenn man zum Beispiel Daten mit einer oder mehreren Busrouten  mit JOSM herunter
 `sed -i 's/"/'\''/g;s/\/>/ \/>/g' ./pfad/zur/datei.osm`
 
 Es werden übrigens die alten HTML-Dateien (dies gilt auch für mit stopareaanalysis2html.sh erstellte Seiten) im Backup-Ordner (backup/) gesichert.
+
+[weiterlesen](pt_analysis2html.sh)
+
