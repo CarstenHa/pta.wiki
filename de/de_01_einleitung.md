@@ -17,7 +17,7 @@ Dieses Skript lädt die Openstreetmap-Daten mittels API herunter und bereitet di
 start.sh führt später auch die Skripte stopareaanalysis2html.sh und pt_analysis2html.sh aus.  
 Um den kompletten Erstellungsprozess in Gang zu setzten, reicht es, start.sh ausführen und bei der anschließenden Abfrage *a* eingeben.
 
-[weiterlesen](start.sh)
+[weiterlesen](de_start.sh)
 
 **stopareaanalysis2html.sh**
 
@@ -33,7 +33,7 @@ Dieses Skript kann auch nur für sich ausgeführt werden. Einfach nur den Skript
 
 Es müssen allerdings alle relevanten OSM-Daten im Ordner *osmdata* vorhanden sein.
 
-[weiterlesen](stopareaanalysis2html.sh)
+[weiterlesen](de_stopareaanalysis2html.sh)
 
 **pt_analysis2html.sh**
 
@@ -54,5 +54,5 @@ Wenn man zum Beispiel Daten mit einer oder mehreren Busrouten  mit JOSM herunter
 
 Es werden übrigens die alten HTML-Dateien (dies gilt auch für mit stopareaanalysis2html.sh erstellte Seiten) im Backup-Ordner (backup/) gesichert.
 
-[weiterlesen](pt_analysis2html.sh)
+[weiterlesen](de_pt_analysis2html.sh)
 

@@ -1,1 +1,1 @@
-Das pta-Wiki auf [deutsch](01einleitung).
+Das pta-Wiki auf [deutsch](de_01_einleitung).
