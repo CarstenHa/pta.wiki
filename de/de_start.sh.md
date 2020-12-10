@@ -2,6 +2,9 @@
 
 Hier finden Sie eine detaillierte Beschreibung der Prozesse von start.sh
 
+start.sh kann ohne Argumente ausgeführt werden, dann führen weitere Abfragen durch den weiteren Prozess.
+Wenn man die Ausführung dieses Programms zeitlich zum Beispiel mit Cron steuern möchte, kann man die Option -a verwenden. Dann werden alle nötigen OSM-Daten runtergeladen und die Erstellung der HTML-Seiten ausgeführt.
+
 Zunächst einige allgemeine Informationen. 
 
 Im weiteren Arbeitsablauf werden die einzelnen Haltestellen und Routen auf den Verbleib in einer übergeordneten Relation mit allen Haltestellen bzw. in einer übergeordneten Relation mit allen Routen überprüft. Deswegen gibt es zwei wichtige OSM-Relationen, die ebenfalls mit heruntergeladen werden. Dies sind die Relationen:
