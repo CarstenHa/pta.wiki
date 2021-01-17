@@ -4,9 +4,9 @@ Man kann mit `sendamail` Statusmeldungen mit einem  SMTP-Client per Mail verschi
 
 **SMTP-Client installieren und einrichten**
 
-Es muss nicht gleich ein richtiger MTA eingerichtet werden, deshalb wird hier der Mail-Versand mit Hilfe von `msmtp` , einem SMTP-Client, beschrieben.
+Es muss nicht gleich ein MTA (Mail Transfer Agent) wie zum Beispiel Postfix installiert und eingerichtet werden, deshalb wird hier der Mail-Versand mit Hilfe von `msmtp` , einem SMTP-Client, beschrieben.
 
-Wenn man noch keinen SMTP-Clienten installiert hat, findet man eine gute Beschreibung auf folgender Seite:
+Wenn man noch keinen SMTP-Client installiert hat, findet man eine gute Beschreibung auf folgender Seite:
 
 <https://decatec.de/linux/linux-einfach-e-mails-versenden-mit-msmtp/>
 
@@ -37,7 +37,7 @@ Wenn man die Nachricht an mehrere E-mail Adressen verschicken möchte, hängt ma
 
 `sendamail` im Verzeichnis `tools/mail/` abspeichern und ausführbar machen.
 
-Am Ende von start.sh wird dann auf sendamail zugegriffen. Es braucht also hierfür kein extra Code geschrieben werden. Folgenden Code finden Sie dort:
+Am Ende von start.sh wird dann auf `sendamail` zugegriffen. Es braucht also hierfür kein extra Code geschrieben werden. Folgender Code ist dort zu finden:
 
     if [ -e "./tools/mail/sendamail" ]; then
      ./tools/mail/sendamail
