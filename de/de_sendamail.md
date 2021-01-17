@@ -30,7 +30,7 @@ Nach der erfolgreichen Einrichtung von `msmtp` kann man sich nun um das Skript `
 
     mailcontent | mail -s "PT-analysis" mailadresse
 
-Hier muss dann `mailadresse` noch durch die eigene E-mail Adresse ersetzt werden.  
+Hier muss dann *mailadresse* noch durch die eigene E-mail Adresse ersetzt werden.  
 Wenn man die Nachricht an mehrere E-mail Adressen verschicken möchte, hängt man einfach die zweite E-mail Adresse an. Also:
 
 `mailcontent | mail -s "PT-analysis" mailadresse1 mailadresse2`
