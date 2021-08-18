@@ -42,7 +42,7 @@ Mit Hilfe dieses Skriptes werden die Routen mit den Tags
 * route=bus
 * type=route
 
-ausgewertet und in die Dateien htmlfiles/takst_sjaelland.html und htmlfiles/stop_platform.html geschrieben.
+ausgewertet und in die Dateien htmlfiles/osmroutes.html und htmlfiles/osm/*.html geschrieben.
 
 Auch dieses Skript kann alleine ausgeführt werden. Die Syntax lautet dann:
 
