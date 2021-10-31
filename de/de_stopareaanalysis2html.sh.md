@@ -22,8 +22,8 @@ und in welchen Routen diese Tags mit der entsprechenden ID vorkommen. Das Ergebn
 
 Desweiteren werden die Tags
 
-`public_transport=station`
-`public_transport=stop_position` und
+`public_transport=station`  
+`public_transport=stop_position` und  
 `public_transport=platform`
 
 auf die korrekten Rollen geprüft (public_transport=station auf leere Rolle).

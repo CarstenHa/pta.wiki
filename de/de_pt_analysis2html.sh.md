@@ -1,6 +1,6 @@
 ## pt_analysis2html.sh
 
-pt-analysis2html.sh erstellt zwei HTML-Seiten. Zum einen werden die Routen ausgewertet und zum anderen werden die einzelnen Haltestellen ausgewertet und in separaten Tabellen in einer weiteren HTML-Seite dargestellt. 
+pt-analysis2html.sh erstellt HTML-Seiten zu den OSM-Routen. Zum einen werden die Routen ausgewertet und zum anderen werden die einzelnen Haltestellen ausgewertet und in separaten Tabellen in einer weiteren HTML-Seite dargestellt. 
 
 Dieses Skript kann auch, quasi als "standalone"-Variante, ohne die Benutzung von start.sh ausgeführt werden. Die Syntax ist dann:
 
@@ -19,7 +19,7 @@ Weitere Besonderheiten dieses Skripts werden im folgenden beschrieben.
 
 In der Datei
 
-`./config/tt_period.cfg`
+`./config/ptarea?/tt_period.cfg`
 
 ist die aktuelle Fahrplanperiode definiert. Die wichtigen Variablen sind
 
