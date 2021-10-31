@@ -25,7 +25,7 @@ Beispiel:
 
 Das hat den Vorteil, das zum Beispiel auch OSM-Daten, die mit JOSM heruntergeladen und abgespeichert wurden, mit diesem Tool ausgewertet werden können. Achtung! Die Original-Datei wird in diesem Fall überschrieben.
 
-**Polyfile, Geokoordinaten und ptarea.cfg **
+**Polyfile, Geokoordinaten und ptarea.cfg**
 
 Nach einigen Datenabrufen mittels Overpass-API wird das Gebiet noch einmal ausgeschnitten. Das wurde deswegen gemacht, um einige lange Routen, die über das Verkehrsgebiet hinausgehen, abzuschneiden und die Datei so etwas zu verkleinern.  
 So wird zum Beispiel aus route_bus_raw.osm nach dem Ausschneiden mit osmconvert route_bus.osm
