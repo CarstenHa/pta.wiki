@@ -25,16 +25,14 @@ Beispiel:
 
 Das hat den Vorteil, das zum Beispiel auch OSM-Daten, die mit JOSM heruntergeladen und abgespeichert wurden, mit diesem Tool ausgewertet werden können. Achtung! Die Original-Datei wird in diesem Fall überschrieben.
 
-**Polyfile, Geokoordinaten und ptarea.cfg**
+**Geodaten, Polyfile und ptarea.cfg**
 
 Nach einigen Datenabrufen mittels Overpass-API wird das Gebiet noch einmal ausgeschnitten. Das wurde deswegen gemacht, um einige lange Routen, die über das Verkehrsgebiet hinausgehen, abzuschneiden und die Datei so etwas zu verkleinern.  
 So wird zum Beispiel aus route_bus_raw.osm nach dem Ausschneiden mit osmconvert route_bus.osm
 
 Dies wurde mit Hilfe eines Polyfiles gemacht, welches im Ordner `tools/poly` zu finden ist. Polyfiles können zum Beispiel mit entsprechendem Plugin mit JOSM erstellt werden.
 
-Alle wichtigen Parameter sind in der Datei `config/ptarea?/ptarea.cfg` zu finden. Das hat den Vorteil, möchte man weitere Verkehrsgebiete einbinden, einfach eine neue ptarea.cfg in einem weiteren ptarea-Ordner erstellen kann.  Im Ordner <https://github.com/CarstenHa/pta/tree/master/config/ptarea1/> kann man sich eine ausgefüllte Datei ptarea.cfg als Beispiel ansehen.
-
-Vorlagen für alle .cfg-Dateien finden sich im Ordner `config/template`.
+Wichtige Parameter sind in der Datei `config/ptarea?/ptarea.cfg` zu finden. Das hat den Vorteil, möchte man weitere Verkehrsgebiete einbinden, einfach eine neue ptarea.cfg in einem weiteren ptarea-Ordner erstellen kann. Vorlagen für alle .cfg-Dateien finden sich im Ordner `config/template`.
 
 **Überprüfungen**
 
