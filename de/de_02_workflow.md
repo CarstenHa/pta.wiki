@@ -9,9 +9,9 @@ Als Beispiel dient die Erstellung der Seiten aus dem Repository:
 
 Für eine komplette Auswertung sind folgende Schritte nötig:
 
-1. Überprüfung der GTFS-Daten in real_bus_stops.cfg:  
+1. Überprüfung der GTFS-Daten in real_bus_stops.cfg (Depot):  
 `cd rcompare`  
-`./rcompare.sh -dg`
+`./rcompare.sh -dg [depotnr]`
 
 2. Eventuell müssen noch einige Routen 'von Hand' angepasst werden. In der Regel werden aber ca. 95% der Routen automatisch aktualisiert.
 
