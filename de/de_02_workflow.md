@@ -26,7 +26,7 @@ Die Depots kann man sich übrigens auflisten lassen mit:
 4. Auswertung der OSM-Daten:  
 `./start.sh -a`
 
-**2. Workflow für neue Routen**  
+**2. Komplettieren von neuen Routen**  
 
 Am Ende der Erstellung mit `./start.sh -a` wird angezeigt, ob neue Routen seit der letzten Auswertung in den OSM-Rohdaten gefunden wurden.  
 Damit man nicht erneut eine komplette Auswertung vornehmen muss, kann man den Vorgang etwas abkürzen.
@@ -39,7 +39,19 @@ Damit man nicht erneut eine komplette Auswertung vornehmen muss, kann man den Vo
 3. Erstellung der OSM-Seiten und Änderung der Seite ./htmlfiles/osmroutes.html:  
 `./pt_analysis2html.sh -s [RelationID]`
 
-**3. Hilfe**
+**3. Route aus pta löschen**
+
+Möchte man eine einzelne Route aus pta löschen, ohne eine komplette Auswertung vornehmen zu müssen, sind folgende Schritte nötig:
+
+1. OSM-Route löschen mit:  
+`./pt_analysis2html.sh -d [RelationID]`  
+Löscht alle relevanten Tabellen und Dateien die mit dieser Relation in Verbindung stehen. Statistiken usw. werden automatisch aktualisiert.
+
+2. GTFS-Dateien löschen und .cfg-Dateien aktualisieren:  
+`cd rcompare && ./rdelete.sh`  
+Löscht alle relevanten Tabellenzeilen und Dateien die mit der abgefragten Relation oder ShapeID in Verbindung stehen. Anschließend werden die config-Dateien aktualisiert.
+
+**4. Hilfe**
 
 Eine etwas ausführlichere Hilfe findet man in den entsprechenden Dateien:
 
